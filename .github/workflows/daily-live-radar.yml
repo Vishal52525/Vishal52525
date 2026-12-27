@@ -53,12 +53,12 @@ jobs:
               `| **Platform Status** | ${statusEmoji} | [99plug.com/status](https://99plug.com/status) |`,
               `| **Audited B2B SaaS Profiles** | **${swCount}+ Tools** | [99plug.com/software](https://99plug.com/software) |`,
               `| **Free FinOps & TCO Calculators** | **${calcCount} Calculators** | [99plug.com/tools](https://99plug.com/tools) |`,
-              `| **Remote MCP Server (`v3.6.0`)** | **${mcpCount} Live Tools** (Zero-Auth) | [99plug.com/mcp](https://99plug.com/mcp) |`,
+              `| **Remote MCP Server (v3.6.0)** | **${mcpCount} Live Tools** (Zero-Auth) | [99plug.com/mcp](https://99plug.com/mcp) |`,
               `| **Audited Open-Source Replacements** | **${ossCount} OSS Repos** | [99plug.com/open-source-alternatives](https://99plug.com/open-source-alternatives) |`,
               `| **Unified AI Inference Router** | **${modelCount} Models** | [99plug.com/ai-router](https://99plug.com/ai-router) |`,
               `| **Verified SaaS Partner Perks** | **${partnersCount} Live Partners** | [99plug.com/partners](https://99plug.com/partners) |`,
               '',
-              `_Last synced autonomously via GitHub Actions: \`${nowUtc}\`_`,
+              `_Last synced autonomously via GitHub Actions: ${nowUtc}_`,
               '<!-- LIVE_TELEMETRY:END -->',
             ].join('\n');
 

@@ -63,6 +63,19 @@ claude mcp add 99plug --transport http https://99plug.com/api/mcp
 
 ---
 
+### System Architecture — How 99plug Powers AI Agents & SaaS FinOps
+
+```mermaid
+flowchart LR
+    A["AI Clients<br/>(Claude Code · Cursor · Gemini CLI)"] -->|Streamable HTTP JSON-RPC| B["99plug Remote MCP v3.6.0<br/>https://99plug.com/api/mcp"]
+    B --> C["<2ms Orama Search<br/>458+ SaaS Profiles"]
+    B --> D["64 Free FinOps &<br/>3-Year TCO Calculators"]
+    B --> E["100-Point GEO &<br/>12-Bot AI Citation Auditor"]
+    B --> F["94 Audited Open-Source<br/>Self-Hosted Docker Swaps"]
+```
+
+---
+
 ### Core Architecture & Focus Areas
 
 `Next.js 16` · `TypeScript` · `Model Context Protocol (MCP)` · `A2A Agent Mesh` · `Prisma ORM` · `MariaDB / PostgreSQL` · `Docker & Coolify` · `FinOps & Cloud TCO` · `AEO / GEO Citation Engineering` · `Autonomous Multi-Agent Systems`

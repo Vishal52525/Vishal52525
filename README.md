@@ -1,0 +1,76 @@
+<div align="center">
+
+# Vishal Singh
+
+**Founder & Principal FinOps / AI Systems Architect at [99plug.com](https://99plug.com)**
+
+*Replacing bloated B2B SaaS subscriptions with audited TCO math, open-source self-hosted business stacks, and zero-auth Model Context Protocol (MCP) infrastructure.*
+
+[![99plug.com](https://img.shields.io/badge/Platform-99plug.com-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://99plug.com)
+[![Remote MCP](https://img.shields.io/badge/Remote_MCP-17_Live_Tools-10B981?style=for-the-badge&logo=anthropic&logoColor=white)](https://99plug.com/mcp)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vishal_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thevishalrajpoot/)
+[![99plug LinkedIn](https://img.shields.io/badge/Company-99plug-1E293B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/99plug/)
+
+</div>
+
+---
+
+### Connect the 99plug Remote MCP Server (Zero-Auth · `<2ms` Orama Search)
+
+Give **Claude Code, Cursor, Windsurf, or Gemini CLI** instant access to **458+ B2B SaaS pricing profiles**, **64 FinOps TCO calculators**, **94 open-source SaaS swaps**, **LLM inference benchmarks**, and **live 100-point GEO / AI citation audits**:
+
+```bash
+# Claude Code (1-line Streamable HTTP install)
+claude mcp add 99plug --transport http https://99plug.com/api/mcp
+```
+
+<details>
+<summary><strong>Standard <code>.mcp.json</code> (Cursor · Windsurf · Gemini CLI · VS Code)</strong></summary>
+
+```json
+{
+  "mcpServers": {
+    "99plug": {
+      "type": "http",
+      "url": "https://99plug.com/api/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+---
+
+### Flagship Projects & Open-Source Infrastructure
+
+| Project | What It Solves | Stack | Live Link |
+| :--- | :--- | :--- | :--- |
+| **[99plug.com](https://99plug.com)** | B2B SaaS FinOps Intelligence, 64 Free TCO Calculators & Open-Source Stack Hub | Next.js 16 · TypeScript · Prisma · MariaDB · Orama | [99plug.com](https://99plug.com) |
+| **[99plug Remote MCP (`v3.6.0`)](https://99plug.com/mcp)** | 17 read-only Streamable HTTP tools (`JSON-RPC 2.0`) + A2A Agent Card (`/.well-known/agent.json`) | Streamable HTTP · OpenAPI 3.2 · Zod | [99plug.com/mcp](https://99plug.com/mcp) |
+| **[apify-99plug-geo-finops-auditor](https://github.com/Vishal52525/apify-99plug-geo-finops-auditor)** | Pay-Per-Event Apify Actor for 12-Bot AI Crawler, `llms.txt`, Technical SEO & SaaS FinOps Audits | Node.js · Apify SDK · GEO Engine | [GitHub Repo](https://github.com/Vishal52525/apify-99plug-geo-finops-auditor) |
+| **[99plug-growth-os](https://github.com/Vishal52525/99plug-growth-os)** | Open-Source Growth OS, Embeddable TCO Widgets, JSON-LD Schemas & Solo Founder Docker Compose Stacks | Docker · Coolify · n8n · Listmonk | [GitHub Repo](https://github.com/Vishal52525/99plug-growth-os) |
+| **[Sovereign Open-Source Alternatives](https://99plug.com/open-source-alternatives)** | 94+ audited MIT/Apache/AGPL replacements cutting 25-seat SaaS spend by 70–95% | Docker · Caddy · Self-Hosted OSS | [Explore Catalog](https://99plug.com/open-source-alternatives) |
+
+---
+
+### Open-Source Ecosystem & MCP Directory Contributions
+
+- **Merged** into [`TensorBlock/awesome-mcp-servers`](https://github.com/TensorBlock/awesome-mcp-servers/pull/12892) (`1,500+ ★`) — 99plug Remote FinOps & GEO MCP Server
+- **Merged** into [`Sagargupta16/awesome-mcp-servers`](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1962) (`950+ ★`) — Zero-Auth SaaS TCO & AI Visibility MCP
+- **Merged** into [`tolkonepiu/best-of-mcp-servers`](https://github.com/tolkonepiu/best-of-mcp-servers/pull/1431) (`460+ ★`) — Best-of MCP FinOps Integration
+- **Verified Connector** on Glama (`com.99plug/finops-mcp`) & active **A2A + Remote MCP** contributor across `awesome-remote-mcp-servers` and `awesome-a2a`
+
+---
+
+### Core Architecture & Focus Areas
+
+`Next.js 16` · `TypeScript` · `Model Context Protocol (MCP)` · `A2A Agent Mesh` · `Prisma ORM` · `MariaDB / PostgreSQL` · `Docker & Coolify` · `FinOps & Cloud TCO` · `AEO / GEO Citation Engineering` · `Autonomous Multi-Agent Systems`
+
+---
+
+### Work With Me / Partnerships
+
+- **SaaS FinOps & Self-Hosted Cloud Audits:** [99plug.com/services](https://99plug.com/services)
+- **Partner & Affiliate Integrations:** [99plug.com/partners](https://99plug.com/partners) · `vishal@99plug.com`
+- **Public API & OpenAPI Spec:** [99plug.com/developers](https://99plug.com/developers)

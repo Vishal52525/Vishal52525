@@ -63,6 +63,21 @@ claude mcp add 99plug --transport http https://99plug.com/api/mcp
 
 ---
 
+### Live Platform Telemetry (Auto-Synced Daily via GitHub Actions)
+
+<!-- LIVE_TELEMETRY:START -->
+| Metric | Live Verified Value | Endpoint |
+| :--- | :--- | :--- |
+| **Platform Status** | 🟢 Operational | [99plug.com/status](https://99plug.com/status) |
+| **Audited B2B SaaS Profiles** | **458+ Tools** | [99plug.com/software](https://99plug.com/software) |
+| **Free FinOps & TCO Calculators** | **64 Calculators** | [99plug.com/tools](https://99plug.com/tools) |
+| **Remote MCP Server (`v3.6.0`)** | **17 Live Tools** (Zero-Auth) | [99plug.com/mcp](https://99plug.com/mcp) |
+| **Audited Open-Source Replacements** | **94 OSS Repos** | [99plug.com/open-source-alternatives](https://99plug.com/open-source-alternatives) |
+| **Verified SaaS Partner Perks** | **25 Live Partners** | [99plug.com/partners](https://99plug.com/partners) |
+<!-- LIVE_TELEMETRY:END -->
+
+---
+
 ### System Architecture — How 99plug Powers AI Agents & SaaS FinOps
 
 ```mermaid

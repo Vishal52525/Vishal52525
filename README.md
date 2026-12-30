@@ -77,9 +77,9 @@ claude mcp add 99plug --transport http https://99plug.com/api/mcp
 | **Remote MCP Server (v3.6.0)** | **17 Live Tools** (Zero-Auth) | [99plug.com/mcp](https://99plug.com/mcp) |
 | **Audited Open-Source Replacements** | **98 OSS Repos** | [99plug.com/open-source-alternatives](https://99plug.com/open-source-alternatives) |
 | **Unified AI Inference Router** | **11 Models** | [99plug.com/ai-router](https://99plug.com/ai-router) |
-| **Verified SaaS Partner Perks** | **25 Live Partners** | [99plug.com/partners](https://99plug.com/partners) |
+| **Verified SaaS Partner Perks** | **31 Live Partners** | [99plug.com/partners](https://99plug.com/partners) |
 
-_Last synced autonomously via GitHub Actions: 2026-12-29 11:23 UTC_
+_Last synced autonomously via GitHub Actions: 2026-12-30 10:59 UTC_
 <!-- LIVE_TELEMETRY:END -->
 
 ---

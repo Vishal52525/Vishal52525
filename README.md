@@ -71,15 +71,15 @@ claude mcp add 99plug --transport http https://99plug.com/api/mcp
 <!-- LIVE_TELEMETRY:START -->
 | Metric | Live Verified Value | Endpoint |
 | :--- | :--- | :--- |
-| **Platform Status** | 🟢 Operational | [99plug.com/status](https://99plug.com/status) |
-| **Audited B2B SaaS Profiles** | **459+ Tools** | [99plug.com/software](https://99plug.com/software) |
+| **Platform Status** | 🟡 Syncing | [99plug.com/status](https://99plug.com/status) |
+| **Audited B2B SaaS Profiles** | **458+ Tools** | [99plug.com/software](https://99plug.com/software) |
 | **Free FinOps & TCO Calculators** | **64 Calculators** | [99plug.com/tools](https://99plug.com/tools) |
 | **Remote MCP Server (v3.6.0)** | **17 Live Tools** (Zero-Auth) | [99plug.com/mcp](https://99plug.com/mcp) |
-| **Audited Open-Source Replacements** | **98 OSS Repos** | [99plug.com/open-source-alternatives](https://99plug.com/open-source-alternatives) |
-| **Unified AI Inference Router** | **11 Models** | [99plug.com/ai-router](https://99plug.com/ai-router) |
-| **Verified SaaS Partner Perks** | **31 Live Partners** | [99plug.com/partners](https://99plug.com/partners) |
+| **Audited Open-Source Replacements** | **94 OSS Repos** | [99plug.com/open-source-alternatives](https://99plug.com/open-source-alternatives) |
+| **Unified AI Inference Router** | **12 Models** | [99plug.com/ai-router](https://99plug.com/ai-router) |
+| **Verified SaaS Partner Perks** | **25 Live Partners** | [99plug.com/partners](https://99plug.com/partners) |
 
-_Last synced autonomously via GitHub Actions: 2026-12-30 10:59 UTC_
+_Last synced autonomously via GitHub Actions: 2026-12-31 11:20 UTC_
 <!-- LIVE_TELEMETRY:END -->
 
 ---

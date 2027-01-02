@@ -79,7 +79,7 @@ claude mcp add 99plug --transport http https://99plug.com/api/mcp
 | **Unified AI Inference Router** | **11 Models** | [99plug.com/ai-router](https://99plug.com/ai-router) |
 | **Verified SaaS Partner Perks** | **31 Live Partners** | [99plug.com/partners](https://99plug.com/partners) |
 
-_Last synced autonomously via GitHub Actions: 2027-01-01 11:31 UTC_
+_Last synced autonomously via GitHub Actions: 2027-01-02 10:38 UTC_
 <!-- LIVE_TELEMETRY:END -->
 
 ---
